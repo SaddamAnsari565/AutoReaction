@@ -9,8 +9,8 @@
  */
 
 // Configuration - Set these environment variables or modify directly
-$BOT_TOKEN = getenv('BOT_TOKEN') ?: '8564526371:AAFqsPsLB3lPy7p88l1CrxwNzD2hu5MPfUU';
-$BOT_USERNAME = getenv('BOT_USERNAME') ?: 'DLSReactionBot';
+$BOT_TOKEN = getenv('BOT_TOKEN') ?: '8530894858:AAHhA-71xnku1IaS3TRRW7m6DH2UgxY3_v0';
+$BOT_USERNAME = getenv('BOT_USERNAME') ?: 'DLS_AutoReaction_bot';
 $EMOJI_LIST = getenv('EMOJI_LIST') ?: '👍❤🔥🥰👏😁🎉🤩🙏👌🕊😍🐳❤‍🔥💯⚡🏆';
 $RANDOM_LEVEL = (int)(getenv('RANDOM_LEVEL') ?: '0');
 $RESTRICTED_CHATS = getenv('RESTRICTED_CHATS') ?: '';
@@ -331,3 +331,4 @@ try {
     echo 'Ok';
 }
 ?>
+
